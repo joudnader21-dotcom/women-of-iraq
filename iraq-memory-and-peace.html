@@ -1,0 +1,2448 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>عراق الذاكرة وصمود النساء</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <style>
+        :root {
+            --ink-dark: #23211e;
+            --ink-muted: #575149;
+            --war-accent: #7c3f24;
+            --war-soft: rgba(124, 63, 36, 0.12);
+            --peace-accent: #2f5d46;
+            --peace-soft: rgba(47, 93, 70, 0.13);
+            --border: rgba(35, 33, 30, 0.14);
+            --radius: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            position: relative;
+            font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", sans-serif;
+            background-color: #1a1715;
+            color: var(--ink-dark);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        html[dir="ltr"] body {
+            font-family: "Plus Jakarta Sans", "IBM Plex Sans Arabic", sans-serif;
+        }
+
+        [dir="auto"] {
+            unicode-bidi: isolate;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background: url("image.png") center / cover no-repeat;
+            filter: saturate(0.95) contrast(1.03);
+        }
+
+        body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(180deg,
+                    rgba(22, 19, 17, 0.38) 0%,
+                    rgba(33, 30, 27, 0.54) 55%,
+                    rgba(24, 36, 29, 0.58) 100%);
+            pointer-events: none;
+        }
+
+        .lang-bar {
+            position: relative;
+            z-index: 5;
+            display: flex;
+            justify-content: flex-end;
+            padding: 12px 20px 0;
+            max-width: 1160px;
+            margin: 0 auto;
+        }
+
+        .lang-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(20, 18, 16, 0.72);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            padding: 4px;
+            border-radius: 999px;
+        }
+
+        .lang-btn {
+            border: none;
+            background: transparent;
+            color: #f5f1ea;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-family: inherit;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .lang-btn.active {
+            background: var(--peace-accent);
+            color: #fff;
+        }
+
+        header.hero {
+            position: relative;
+            min-height: 410px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+            padding: 24px 20px 52px;
+            background: linear-gradient(to bottom,
+                    rgba(20, 17, 15, 0.16) 0%,
+                    rgba(20, 17, 15, 0.65) 100%);
+            overflow: hidden;
+        }
+
+        .hero-inner {
+            position: relative;
+            z-index: 2;
+            max-width: 860px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(20, 18, 16, 0.6);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            padding: 6px 15px;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            margin-bottom: 14px;
+        }
+
+        header.hero h1 {
+            font-family: "Aref Ruqaa", "Plus Jakarta Sans", serif;
+            font-size: clamp(2.1rem, 4.5vw, 3.3rem);
+            font-weight: 700;
+            line-height: 1.35;
+            margin-bottom: 10px;
+            text-shadow: 0 3px 16px rgba(0, 0, 0, 0.6);
+        }
+
+        header.hero p {
+            max-width: 640px;
+            margin: 0 auto 22px;
+            color: #f7f4ee;
+            font-size: 1.02rem;
+            line-height: 1.65;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+        }
+
+        nav.quick-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        nav.quick-nav a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            color: #fff;
+            text-decoration: none;
+            background: rgba(25, 22, 20, 0.62);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255, 255, 255, 0.24);
+            padding: 7px 12px;
+            border-radius: 11px;
+            font-size: 0.86rem;
+            font-weight: 500;
+            line-height: 1;
+            transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+        }
+
+        nav.quick-nav a:hover {
+            background: rgba(47, 93, 70, 0.88);
+            border-color: rgba(255, 255, 255, 0.45);
+            transform: translateY(-2px);
+        }
+
+        .nav-icon {
+            width: 15px;
+            height: 15px;
+            flex-shrink: 0;
+            display: block;
+        }
+
+        .section-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+        }
+
+        .section-icon {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            color: var(--peace-accent);
+            display: block;
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 36px 20px 72px;
+        }
+
+        section.section-box {
+            background: rgba(255, 252, 247, 0.9);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            border-radius: var(--radius);
+            padding: 26px;
+            margin-bottom: 24px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 18px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 12px;
+        }
+
+        .section-header h2 {
+            font-family: "Aref Ruqaa", "Plus Jakarta Sans", serif;
+            font-size: 1.55rem;
+            color: var(--ink-dark);
+            line-height: 1.4;
+        }
+
+        .tag-war {
+            background: var(--war-soft);
+            color: var(--war-accent);
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.84rem;
+            font-weight: 700;
+        }
+
+        .tag-peace {
+            background: var(--peace-soft);
+            color: var(--peace-accent);
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.84rem;
+            font-weight: 700;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 16px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 16px;
+        }
+
+        .card {
+            background: rgba(246, 241, 232, 0.88);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 18px;
+        }
+
+        .card h3 {
+            font-size: 1.05rem;
+            margin-bottom: 6px;
+            color: var(--ink-dark);
+        }
+
+        .card p,
+        .card li {
+            color: var(--ink-muted);
+            font-size: 0.94rem;
+        }
+
+        .card ul {
+            padding-inline-start: 18px;
+        }
+
+        .card a {
+            color: var(--peace-accent);
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .card a:hover {
+            color: var(--war-accent);
+        }
+
+        .landmark-card {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            align-items: center;
+            background: rgba(246, 241, 232, 0.9);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 16px;
+            margin-top: 14px;
+        }
+
+        .landmark-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .awareness-card {
+            border-inline-start: 4px solid var(--war-accent);
+            background: rgba(255, 250, 245, 0.92);
+        }
+
+        .awareness-card .source-note {
+            margin-top: 8px;
+            font-size: 0.82rem;
+            color: var(--war-accent);
+            font-weight: 600;
+        }
+
+        .awareness-card .source-note a {
+            color: var(--war-accent);
+        }
+
+        /* معرض الكتاب القابل للتقليب بدون نصوص تحت الصور */
+        .book-stage {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            padding: 10px 0 4px;
+        }
+
+        .book-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 560px;
+            height: 360px;
+            perspective: 1600px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 540px) {
+            .book-wrapper {
+                height: 265px;
+            }
+        }
+
+        .book-spine {
+            position: absolute;
+            top: 6px;
+            bottom: 6px;
+            inset-inline-start: 0;
+            width: 14px;
+            border-radius: 8px 3px 3px 8px;
+            background: linear-gradient(90deg, #2d221c, #5c4333, #3c2b21);
+            box-shadow: -3px 6px 16px rgba(0, 0, 0, 0.35);
+            z-index: 20;
+        }
+
+        .flipbook {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+        }
+
+        .book-page {
+            position: absolute;
+            inset: 0;
+            border-radius: 14px;
+            overflow: hidden;
+            background: #efe9de;
+            border: 6px solid #fdfaf4;
+            box-shadow:
+                0 14px 32px rgba(35, 33, 30, 0.24),
+                inset 0 0 0 1px rgba(35, 33, 30, 0.12);
+            transform-origin: left center;
+            transform-style: preserve-3d;
+            transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        html[dir="rtl"] .book-page {
+            transform-origin: right center;
+        }
+
+        .book-page img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            user-select: none;
+        }
+
+        .book-page.flipped-next {
+            transform: rotateY(-115deg);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        html[dir="rtl"] .book-page.flipped-next {
+            transform: rotateY(115deg);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .book-page.flipped-prev {
+            transform: rotateY(115deg);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        html[dir="rtl"] .book-page.flipped-prev {
+            transform: rotateY(-115deg);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .book-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .book-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 8px 18px;
+            border-radius: 999px;
+            border: 1.5px solid var(--peace-accent);
+            background: #fff;
+            color: var(--peace-accent);
+            font-family: inherit;
+            font-size: 0.88rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+        }
+
+        .book-btn:hover:not(:disabled) {
+            background: var(--peace-accent);
+            color: #fff;
+            transform: translateY(-1px);
+        }
+
+        .book-btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+        .book-counter {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            background: rgba(246, 241, 232, 0.9);
+            border: 1px solid var(--border);
+            padding: 5px 14px;
+            border-radius: 999px;
+        }
+
+        .book-dots {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .book-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            border: none;
+            background: rgba(35, 33, 30, 0.22);
+            cursor: pointer;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .book-dot.active {
+            background: var(--peace-accent);
+            transform: scale(1.25);
+        }
+
+        .voice-circle-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .voice-circle-card {
+            background: rgba(232, 241, 236, 0.92);
+            border: 1px solid rgba(47, 93, 70, 0.25);
+            border-radius: 18px;
+            padding: 22px 18px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 12px;
+        }
+
+        .voice-orb {
+            width: 118px;
+            height: 118px;
+            border-radius: 50%;
+            background:
+                radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.45), transparent 60%),
+                linear-gradient(145deg, var(--peace-accent), #477a5f);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            box-shadow:
+                0 0 0 6px rgba(47, 93, 70, 0.14),
+                0 10px 24px rgba(35, 33, 30, 0.18);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .voice-orb.is-playing {
+            transform: scale(1.04);
+            box-shadow:
+                0 0 0 10px rgba(47, 93, 70, 0.24),
+                0 14px 30px rgba(47, 93, 70, 0.35);
+        }
+
+        .voice-orb svg {
+            width: 28px;
+            height: 28px;
+        }
+
+        .voice-orb span {
+            font-size: 0.78rem;
+            font-weight: 600;
+            opacity: 0.95;
+        }
+
+        .voice-circle-card h3 {
+            color: var(--peace-accent);
+            font-size: 1.05rem;
+        }
+
+        .voice-circle-card p {
+            font-size: 0.92rem;
+            color: var(--ink-muted);
+        }
+
+        .upload-circle-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #fff;
+            color: var(--peace-accent);
+            border: 1.5px solid var(--peace-accent);
+            padding: 7px 14px;
+            border-radius: 999px;
+            font-size: 0.86rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .upload-circle-btn:hover {
+            background: var(--peace-accent);
+            color: #fff;
+        }
+
+        .voice-file-name {
+            font-size: 0.82rem;
+            color: var(--ink-muted);
+            min-height: 18px;
+            word-break: break-word;
+        }
+
+        .voice-circle-card audio {
+            width: 100%;
+            margin-top: 4px;
+        }
+
+        form.blog-form {
+            display: grid;
+            gap: 14px;
+            background: rgba(246, 241, 232, 0.88);
+            padding: 20px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+            margin-bottom: 20px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 14px;
+        }
+
+        label {
+            display: block;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 6px;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        select,
+        textarea,
+        input[type="file"] {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.95);
+            font-family: inherit;
+            font-size: 0.94rem;
+        }
+
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        button.btn-primary {
+            background: var(--peace-accent);
+            color: #fff;
+            border: none;
+            padding: 11px 22px;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 0.96rem;
+            font-weight: 700;
+            cursor: pointer;
+            width: fit-content;
+        }
+
+        button.btn-primary:hover {
+            background: #234735;
+        }
+
+        .entry-card {
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 16px;
+            margin-bottom: 12px;
+        }
+
+        .entry-card.is-kept {
+            border-inline-start: 4px solid var(--peace-accent);
+            background: rgba(244, 250, 246, 0.96);
+        }
+
+        .entry-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 8px;
+            font-size: 0.88rem;
+            color: var(--ink-muted);
+        }
+
+        .privacy-badge {
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 0.78rem;
+        }
+
+        .privacy-public {
+            background: var(--peace-soft);
+            color: var(--peace-accent);
+        }
+
+        .privacy-hidden {
+            background: var(--war-soft);
+            color: var(--war-accent);
+        }
+
+        .kept-badge {
+            background: rgba(47, 93, 70, 0.18);
+            color: var(--peace-accent);
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 0.78rem;
+        }
+
+        .entry-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .action-btn {
+            padding: 6px 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: #f8f5ef;
+            color: var(--ink-dark);
+            font-family: inherit;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.18s ease, color 0.18s ease;
+        }
+
+        .action-btn:hover {
+            background: #ebe4d7;
+        }
+
+        .action-btn.keep-active {
+            background: var(--peace-accent);
+            border-color: var(--peace-accent);
+            color: #fff;
+        }
+
+        .action-btn.delete-btn {
+            border-color: rgba(124, 63, 36, 0.35);
+            color: var(--war-accent);
+            background: rgba(124, 63, 36, 0.06);
+        }
+
+        .action-btn.delete-btn:hover {
+            background: var(--war-accent);
+            color: #fff;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 24px 16px;
+            color: var(--ink-muted);
+            background: rgba(246, 241, 232, 0.65);
+            border-radius: 12px;
+            border: 1px dashed var(--border);
+            font-size: 0.92rem;
+        }
+
+        /* سلايدات سريعة عن حقوق المرأة والعدالة */
+        .quick-slides-box {
+            background: rgba(246, 241, 232, 0.92);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 22px;
+        }
+
+        .slide-panel {
+            display: none;
+            animation: fadeSlide 0.28s ease;
+        }
+
+        .slide-panel.active {
+            display: block;
+        }
+
+        @keyframes fadeSlide {
+            from {
+                opacity: 0;
+                transform: translateY(6px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .slide-pill {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+            background: var(--war-soft);
+            color: var(--war-accent);
+        }
+
+        .slide-pill.justice-pill {
+            background: var(--peace-soft);
+            color: var(--peace-accent);
+        }
+
+        .slide-panel h3 {
+            font-size: 1.2rem;
+            color: var(--ink-dark);
+            margin-bottom: 8px;
+        }
+
+        .slide-panel p {
+            color: var(--ink-muted);
+            font-size: 0.96rem;
+            line-height: 1.75;
+        }
+
+        .slides-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 18px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border);
+        }
+
+        /* خارطة الطريق المتعرجة المتحركة من بداية البلد إلى اليوم */
+        .roadmap-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .walk-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: var(--peace-accent);
+            color: #fff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 999px;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s ease, transform 0.15s ease;
+        }
+
+        .walk-btn:hover {
+            background: #234735;
+            transform: translateY(-1px);
+        }
+
+        .walk-btn.is-walking {
+            background: var(--war-accent);
+        }
+
+        .roadmap-layout {
+            display: grid;
+            grid-template-columns: minmax(290px, 1.05fr) minmax(270px, 1fr);
+            gap: 20px;
+            align-items: start;
+        }
+
+        @media (max-width: 820px) {
+            .roadmap-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .winding-road-box {
+            position: relative;
+            background: rgba(246, 241, 232, 0.9);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 18px 14px;
+            overflow: hidden;
+        }
+
+        .road-canvas {
+            position: relative;
+            width: 100%;
+            height: 460px;
+        }
+
+        .road-svg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .road-base-path {
+            fill: none;
+            stroke: rgba(47, 93, 70, 0.24);
+            stroke-width: 7;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .road-active-path {
+            fill: none;
+            stroke: var(--peace-accent);
+            stroke-width: 7;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            transition: stroke-dashoffset 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .road-walker {
+            position: absolute;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: var(--war-accent);
+            border: 3px solid #fff;
+            box-shadow: 0 0 0 5px rgba(124, 63, 36, 0.28), 0 4px 12px rgba(0, 0, 0, 0.3);
+            transform: translate(-50%, -50%);
+            transition: left 0.55s cubic-bezier(0.22, 1, 0.36, 1), top 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+            z-index: 6;
+            pointer-events: none;
+        }
+
+        .road-stop {
+            position: absolute;
+            transform: translate(-50%, -50%);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.95);
+            border: 1.5px solid var(--border);
+            border-radius: 999px;
+            padding: 5px 12px 5px 6px;
+            font-family: inherit;
+            color: var(--ink-dark);
+            cursor: pointer;
+            z-index: 5;
+            max-width: 205px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+        }
+
+        html[dir="rtl"] .road-stop {
+            padding: 5px 6px 5px 12px;
+        }
+
+        .road-stop:hover {
+            transform: translate(-50%, -50%) scale(1.04);
+            border-color: var(--peace-accent);
+        }
+
+        .road-stop.reached .road-num {
+            background: var(--peace-accent);
+            color: #fff;
+        }
+
+        .road-stop.active {
+            border-color: var(--war-accent);
+            background: #fffaf5;
+            transform: translate(-50%, -50%) scale(1.06);
+            z-index: 7;
+        }
+
+        .road-stop.active .road-num {
+            background: var(--war-accent);
+            color: #fff;
+        }
+
+        .road-num {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: rgba(47, 93, 70, 0.16);
+            color: var(--peace-accent);
+            font-weight: 700;
+            font-size: 0.82rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .road-stop-text {
+            font-size: 0.8rem;
+            font-weight: 700;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .roadmap-detail-card {
+            background: rgba(255, 255, 255, 0.95);
+            border: 1px solid var(--border);
+            border-inline-start: 4px solid var(--peace-accent);
+            border-radius: 16px;
+            padding: 22px;
+            position: sticky;
+            top: 18px;
+        }
+
+        .roadmap-step-tag {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--peace-accent);
+            background: var(--peace-soft);
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+
+        .roadmap-detail-card h3 {
+            font-size: 1.22rem;
+            color: var(--ink-dark);
+            margin-bottom: 10px;
+        }
+
+        .roadmap-detail-card p {
+            color: var(--ink-muted);
+            font-size: 0.96rem;
+            line-height: 1.75;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px 16px;
+            color: #f5f1ea;
+            background: rgba(22, 19, 17, 0.68);
+            backdrop-filter: blur(6px);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="lang-bar">
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+            <button type="button" class="lang-btn active" data-lang-btn="ar">العربية</button>
+            <button type="button" class="lang-btn" data-lang-btn="en">English</button>
+        </div>
+    </div>
+
+    <header class="hero">
+        <div class="hero-inner">
+            <div class="hero-badge">
+                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 3c-2.5 4-2.5 8 0 12 2.5-4 2.5-8 0-12z" />
+                    <path d="M5 19c4-1 10-1 14 0" stroke-linecap="round" />
+                </svg>
+                <span data-i18n="heroBadge">ذاكرة العراق والسلام</span>
+            </div>
+
+            <h1 data-i18n="heroTitle">عراق الذاكرة وصمود النساء</h1>
+            <p data-i18n="heroSubtitle">
+                تاريخ التهجير والحروب، حكايات النساء، إنجازات وأبحاث، وصوت الناس في مساحة تحفظ الخصوصية.
+            </p>
+
+            <nav class="quick-nav">
+                <a href="#people">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <circle cx="12" cy="12" r="8" />
+                        <path d="M12 4v16M4 12h16" opacity="0.6" />
+                    </svg>
+                    <span data-i18n="navPeople">العراقيون كشعب</span>
+                </a>
+                <a href="#women">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <circle cx="12" cy="9" r="5" />
+                        <path d="M12 14v7M9 18h6" stroke-linecap="round" />
+                    </svg>
+                    <span data-i18n="navWomen">النساء العراقيات</span>
+                </a>
+                <a href="#achievements">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <polygon
+                            points="12 3 14.8 9 21 9.8 16.4 14.2 17.6 20.5 12 17.4 6.4 20.5 7.6 14.2 3 9.8 9.2 9 12 3" />
+                    </svg>
+                    <span data-i18n="navAchievements">الإنجازات</span>
+                </a>
+                <a href="#research">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M5 5h11a3 3 0 0 1 3 3v11H8a3 3 0 0 0-3 3V5z" />
+                        <path d="M9 9h6M9 13h4" stroke-linecap="round" />
+                    </svg>
+                    <span data-i18n="navResearch">الأبحاث والمصادر</span>
+                </a>
+                <a href="#figures">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M12 4l2.2 4.5L19 9.2l-3.5 3.4.8 4.9L12 15.2l-4.3 2.3.8-4.9L5 9.2l4.8-.7L12 4z" />
+                        <circle cx="12" cy="12" r="2" />
+                    </svg>
+                    <span data-i18n="navFigures">شخصيات بارزة</span>
+                </a>
+                <a href="#gallery">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="3" y="5" width="18" height="14" rx="3" />
+                        <circle cx="15.5" cy="10" r="1.5" />
+                        <path d="M4 17l5-5 4 4 3-2.5 4 3.5" stroke-linejoin="round" />
+                    </svg>
+                    <span data-i18n="navGallery">الصور</span>
+                </a>
+                <a href="#help-women">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M7 13c2-3 8-3 10 0" stroke-linecap="round" />
+                        <path d="M12 6v4M9 8l3 2 3-2" stroke-linecap="round" stroke-linejoin="round" />
+                        <circle cx="12" cy="17" r="2" />
+                    </svg>
+                    <span data-i18n="navHelpWomen">كيف نساعد المرأة</span>
+                </a>
+                <a href="#blog">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M12 4a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V7a3 3 0 0 0-3-3z" />
+                        <path d="M6 11a6 6 0 0 0 12 0M12 17v3" stroke-linecap="round" />
+                    </svg>
+                    <span data-i18n="navBlog">المدونة</span>
+                </a>
+                <a href="#justice-slides">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="3" y="4" width="18" height="14" rx="2" />
+                        <path d="M8 21h8M12 18v3" stroke-linecap="round" />
+                    </svg>
+                    <span data-i18n="navSlides">حقوق المرأة والعدالة</span>
+                </a>
+                <a href="#iraq-roadmap">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <circle cx="6" cy="6" r="2.5" />
+                        <circle cx="18" cy="12" r="2.5" />
+                        <circle cx="8" cy="18" r="2.5" />
+                        <path d="M8.5 6.5l7 5M15.5 12.5l-5 5" stroke-dasharray="2 2" />
+                    </svg>
+                    <span data-i18n="navRoadmap">خارطة المسار</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="people" class="section-box">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <circle cx="12" cy="12" r="8" />
+                        <path d="M12 4v16M4 12h16" opacity="0.6" />
+                    </svg>
+                    <h2 data-i18n="peopleHeading">ما يميّز العراقيين كشعب</h2>
+                </div>
+                <span class="tag-peace" data-i18n="peopleTag">ذاكرة وتكافل</span>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h3 data-i18n="peopleCard1Title">التكافل وقت الأزمات</h3>
+                    <p data-i18n="peopleCard1Text">تبرز في المجتمع العراقي مبادرات تطوعية حقيقية وقت الشدائد، مثل فرق
+                        التطوع في نينوى ومبادرة «مسرة» لدعم الأسر في الأنبار.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="peopleCard2Title">التشبث بالذاكرة والهوية</h3>
+                    <p data-i18n="peopleCard2Text">ذاكرة ثقافية وفنية وتاريخية حاضرة في حياة الناس ومعالم المدن والعودة
+                        إلى البناء رغم التهجير والحروب.</p>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img src="image.png" alt="نصب الشهيد في بغداد" />
+                <div>
+                    <h3 data-i18n="landmarkTitle">معلم حقيقي في الذاكرة: نصب الشهيد (بغداد)</h3>
+                    <p data-i18n="landmarkText">من أبرز المعالم المعمارية والرمزية في بغداد، يجمع بين طابع الذاكرة
+                        الوطنية والامتداد البصري في قلب المدينة.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="women" class="section-box">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <circle cx="12" cy="9" r="5" />
+                        <path d="M12 14v7M9 18h6" stroke-linecap="round" />
+                    </svg>
+                    <h2 data-i18n="womenHeading">النساء العراقيات</h2>
+                </div>
+                <span class="tag-war" data-i18n="womenTag">صمود وحضور</span>
+            </div>
+            <div class="grid-2">
+                <div class="card">
+                    <h3 data-i18n="womenCard1Title">مواجهة أعباء النزوح والحروب</h3>
+                    <p data-i18n="womenCard1Text">تحمّلت العراقيات أعباء مضاعفة في النزوح والفقد وإعالة الأسر، مع حاجة
+                        مستمرة للحماية والعدالة والدعم.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="womenCard2Title">حضور علمي ومدني ومجتمعي</h3>
+                    <p data-i18n="womenCard2Text">تواصل النساء العراقيات إسهامهن في التعليم، الأدب، العمارة، العمل
+                        العام، والمبادرات النسائية التوثيقية.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="section-box">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <polygon
+                            points="12 3 14.8 9 21 9.8 16.4 14.2 17.6 20.5 12 17.4 6.4 20.5 7.6 14.2 3 9.8 9.2 9 12 3" />
+                    </svg>
+                    <h2 data-i18n="achievementsHeading">الإنجازات</h2>
+                </div>
+                <span class="tag-peace" data-i18n="achievementsTag">أثر واقعي</span>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <h3 data-i18n="ach1Title">الأدب والعمارة والفن</h3>
+                    <p data-i18n="ach1Text">إسهامات بارزة مثل نازك الملائكة في الشعر العربي الحديث وزها حديد في العمارة
+                        المعاصرة.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="ach2Title">حقوق الإنسان والعمل العام</h3>
+                    <p data-i18n="ach2Text">حضور لافت مثل د. نزيهة الدليمي في العمل العام وحقوق المرأة، ونادية مراد في
+                        الدفاع عن حقوق الإنسان.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="ach3Title">مبادرات التطوع والمجتمع</h3>
+                    <p data-i18n="ach3Text">فرق تطوعية ومبادرات شبابية ونسائية مثل مبادرة «مسرة» وتوثيق قصص النساء
+                        والذاكرة المجتمعية.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="research" class="section-box">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M5 5h11a3 3 0 0 1 3 3v11H8a3 3 0 0 0-3 3V5z" />
+                        <path d="M9 9h6M9 13h4" stroke-linecap="round" />
+                    </svg>
+                    <h2 data-i18n="researchHeading">الأبحاث والدراسات والمصادر</h2>
+                </div>
+                <span class="tag-war" data-i18n="researchTag">توثيق ومصادر</span>
+            </div>
+
+            <div class="grid-2" style="margin-bottom: 18px;">
+                <div class="card">
+                    <h3 data-i18n="resGroup1Title">النزوح واللجوء</h3>
+                    <ul>
+                        <li>
+                            <strong data-i18n="res1ItemTitle">IOM العراق (مصفوفة تتبع النزوح DTM):</strong>
+                            <span data-i18n="res1ItemDesc">بيانات النزوح الداخلي والعودة —</span>
+                            <a href="https://dtm.iom.int/iraq" target="_blank" rel="noopener noreferrer"
+                                data-i18n="openLink">فتح المصدر</a>
+                        </li>
+                        <li>
+                            <strong data-i18n="res2ItemTitle">UNHCR (الوضع في العراق):</strong>
+                            <span data-i18n="res2ItemDesc">أوضاع اللاجئين والنازحين والحماية —</span>
+                            <a href="https://data.unhcr.org/en/country/irq" target="_blank" rel="noopener noreferrer"
+                                data-i18n="openLink">فتح المصدر</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 data-i18n="resGroup2Title">النساء والتاريخ</h3>
+                    <ul>
+                        <li>
+                            <strong data-i18n="res3ItemTitle">UN Women (الدول العربية والعراق):</strong>
+                            <span data-i18n="res3ItemDesc">تقارير النساء في النزاعات والحماية والعدالة —</span>
+                            <a href="https://arabstates.unwomen.org" target="_blank" rel="noopener noreferrer"
+                                data-i18n="openLink">فتح المصدر</a>
+                        </li>
+                        <li>
+                            <strong data-i18n="res4ItemTitle">مراجع ودراسات حقوقية وتاريخية:</strong>
+                            <span data-i18n="res4ItemDesc">تقارير وأبحاث حول النزاعات والنساء —</span>
+                            <a href="https://www.unwomen.org/en/what-we-do/ending-violence-against-women/facts-and-figures"
+                                target="_blank" rel="noopener noreferrer" data-i18n="openLink">فتح المصدر</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="grid-3">
+                <div class="card awareness-card">
+                    <h3 data-i18n="aw1Title">عنف غير ظاهر</h3>
+                    <p data-i18n="aw1Text">يشمل السيطرة القسرية، الديون القسرية، العنف التوليدي، والعنف الرقمي.</p>
+                    <div class="source-note">
+                        <span data-i18n="sourcePrefix">المصدر:</span> UN Women —
+                        <a href="https://www.unwomen.org/en/what-we-do/ending-violence-against-women" target="_blank"
+                            rel="noopener noreferrer" data-i18n="readSource">الاطلاع على المصدر</a>
+                    </div>
+                </div>
+
+                <div class="card awareness-card">
+                    <h3 data-i18n="aw2Title">بداية مبكرة وصمت</h3>
+                    <p data-i18n="aw2Text">قد يبدأ العنف مبكراً، وتدفع الوصمة والخوف كثيراً من الناجيات إلى الصمت.</p>
+                    <div class="source-note">
+                        <span data-i18n="sourcePrefix">المصدر:</span> WHO و UNSTATS —
+                        <a href="https://www.who.int/news-room/fact-sheets/detail/violence-against-women"
+                            target="_blank" rel="noopener noreferrer" data-i18n="readSource">الاطلاع على المصدر</a>
+                    </div>
+                </div>
+
+                <div class="card awareness-card">
+                    <h3 data-i18n="aw3Title">السلطة والاعتراف</h3>
+                    <p data-i18n="aw3Text">يرتبط بالسلطة والسيطرة، وتسميته بالاسم تدعم الحماية والعدالة.</p>
+                    <div class="source-note">
+                        <span data-i18n="sourcePrefix">المصدر:</span> UN Women —
+                        <a href="https://arabstates.unwomen.org" target="_blank" rel="noopener noreferrer"
+                            data-i18n="readSource">الاطلاع على المصدر</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="figures" class="section-box">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M12 4l2.2 4.5L19 9.2l-3.5 3.4.8 4.9L12 15.2l-4.3 2.3.8-4.9L5 9.2l4.8-.7L12 4z" />
+                        <circle cx="12" cy="12" r="2" />
+                    </svg>
+                    <h2 data-i18n="figuresHeading">شخصيات بارزة من العراق</h2>
+                </div>
+                <span class="tag-peace" data-i18n="figuresTag">رموز وإنجازات</span>
+            </div>
+
+            <div class="grid-2">
+                <div class="card" style="display: flex; gap: 14px; align-items: flex-start;">
+                    <img src="نازك الملائكة.png" alt="نازك الملائكة"
+                        style="width: 86px; height: 86px; object-fit: cover; object-position: center top; border-radius: 12px; flex-shrink: 0; background: #e5dfd5;" />
+                    <div>
+                        <h3 data-i18n="fig1Name">نازك الملائكة</h3>
+                        <p data-i18n="fig1Bio">من أبرز رواد الشعر الحر والتفعيلة في الأدب العربي الحديث، وأسهمت بنقدها
+                            وشعرها في تجديد القصيدة العربية.</p>
+                    </div>
+                </div>
+
+                <div class="card" style="display: flex; gap: 14px; align-items: flex-start;">
+                    <img src="زها حديد.png" alt="زها حديد"
+                        style="width: 86px; height: 86px; object-fit: cover; object-position: center top; border-radius: 12px; flex-shrink: 0; background: #e5dfd5;" />
+                    <div>
+                        <h3 data-i18n="fig2Name">زها حديد</h3>
+                        <p data-i18n="fig2Bio">معمارية عراقية عالمية عُرفت بأسلوبها التفكيكي والانسيابي المبتكر، وحازت
+                            جوائز معمارية دولية بارزة منها جائزة بريتزكر.</p>
+                    </div>
+                </div>
+
+                <div class="card" style="display: flex; gap: 14px; align-items: flex-start;">
+                    <img src="د. نزيهة الدليمي.png" alt="د. نزيهة الدليمي"
+                        style="width: 86px; height: 86px; object-fit: cover; object-position: center top; border-radius: 12px; flex-shrink: 0; background: #e5dfd5;" />
+                    <div>
+                        <h3 data-i18n="fig3Name">د. نزيهة الدليمي</h3>
+                        <p data-i18n="fig3Bio">من أوائل النساء اللواتي تولين حقيبة وزارية في العراق والمنطقة العربية،
+                            وبرزت في الدفاع عن حقوق المرأة والعمل الاجتماعي.</p>
+                    </div>
+                </div>
+
+                <div class="card" style="display: flex; gap: 14px; align-items: flex-start;">
+                    <img src="نادية مراد.png" alt="نادية مراد"
+                        style="width: 86px; height: 86px; object-fit: cover; object-position: center top; border-radius: 12px; flex-shrink: 0; background: #e5dfd5;" />
+                    <div>
+                        <h3 data-i18n="fig4Name">نادية مراد</h3>
+                        <p data-i18n="fig4Bio">ناشطة حقوقية عراقية وحائزة على جائزة نوبل للسلام، كرّست جهودها للدفاع عن
+                            الناجيات من النزاعات والاتجار بالبشر ودعم المجتمعات المتضررة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section-box">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="3" y="5" width="18" height="14" rx="3" />
+                        <circle cx="15.5" cy="10" r="1.5" />
+                        <path d="M4 17l5-5 4 4 3-2.5 4 3.5" stroke-linejoin="round" />
+                    </svg>
+                    <h2 data-i18n="galleryHeading">صور من الحروب والتهجير</h2>
+                </div>
+                <span class="tag-war" data-i18n="galleryTag">ذاكرة بصرية</span>
+            </div>
+
+            <div class="book-stage">
+                <div class="book-wrapper" id="bookWrapper" title="اضغط لتقليب الصفحة">
+                    <div class="book-spine"></div>
+                    <div class="flipbook" id="flipbook">
+                        <div class="book-page" data-index="0"><img src="image.png" alt="" /></div>
+                        <div class="book-page" data-index="1"><img src="image copy.png" alt="" /></div>
+                        <div class="book-page" data-index="2"><img src="image copy 2.png" alt="" /></div>
+                        <div class="book-page" data-index="3"><img src="image copy 3.png" alt="" /></div>
+                        <div class="book-page" data-index="4"><img src="image copy 4.png" alt="" /></div>
+                        <div class="book-page" data-index="5"><img src="image copy 5.png" alt="" /></div>
+                        <div class="book-page" data-index="6"><img src="image copy 6.png" alt="" /></div>
+                        <div class="book-page" data-index="7"><img src="image copy 7.png" alt="" /></div>
+                        <div class="book-page" data-index="8"><img src="image copy 8.png" alt="" /></div>
+                    </div>
+                </div>
+
+                <div class="book-controls">
+                    <button type="button" class="book-btn" id="prevPageBtn" data-i18n="prevPage">السابق</button>
+                    <span class="book-counter" id="bookCounter">1 / 9</span>
+                    <button type="button" class="book-btn" id="nextPageBtn" data-i18n="nextPage">التالي</button>
+                </div>
+
+                <div class="book-dots" id="bookDots"></div>
+            </div>
+        </section>
+
+        <section id="help-women" class="section-box">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M7 13c2-3 8-3 10 0" stroke-linecap="round" />
+                        <path d="M12 6v4M9 8l3 2 3-2" stroke-linecap="round" stroke-linejoin="round" />
+                        <circle cx="12" cy="17" r="2" />
+                    </svg>
+                    <h2 data-i18n="helpHeading">كيف نساعد المرأة (صوتنا جميعاً)</h2>
+                </div>
+                <span class="tag-peace" data-i18n="helpTag">دعم ومبادرة</span>
+            </div>
+
+            <div class="card" style="margin-bottom: 18px;">
+                <h3 data-i18n="helpBoxTitle">كيف نساعد؟</h3>
+                <ul>
+                    <li data-i18n="helpPoint1">إنصات آمن دون لوم واحترام لقرار المرأة وخصوصيتها.</li>
+                    <li data-i18n="helpPoint2">وعي واضح بأشكال العنف وقنوات الدعم النفسي والقانوني.</li>
+                    <li data-i18n="helpPoint3">دعم التعليم والاستقلال الاقتصادي.</li>
+                </ul>
+            </div>
+
+            <div class="voice-circle-grid">
+                <div class="voice-circle-card">
+                    <div class="voice-orb" id="orb-1">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M12 4a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V7a3 3 0 0 0-3-3z" />
+                            <path d="M6 11a6 6 0 0 0 12 0M12 17v3" stroke-linecap="round" />
+                        </svg>
+                        <span id="status-1" data-i18n="readyToPlay">جاهز للاستماع</span>
+                    </div>
+
+                    <h3 data-i18n="voice1Title">من قلب الحكاية (لهجة عراقية)</h3>
+                    <p data-i18n="voice1Desc">كلمة من واقع التجربة والذاكرة وصمود المرأة.</p>
+
+                    <label class="upload-circle-btn" for="voiceUpload1">
+                        <span data-i18n="uploadAudioBtn">تبديل الملف الصوتي</span>
+                    </label>
+                    <input type="file" id="voiceUpload1" accept="audio/*" style="display: none;" />
+                    <div class="voice-file-name" id="fileName1">أكو حقوق ضاعت وسط كل .mp3</div>
+
+                    <audio id="audioPlayer1" controls preload="metadata" src="/أكو حقوق ضاعت وسط كل.mp3"></audio>
+                </div>
+
+                <div class="voice-circle-card">
+                    <div class="voice-orb" id="orb-2">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M12 4a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V7a3 3 0 0 0-3-3z" />
+                            <path d="M6 11a6 6 0 0 0 12 0M12 17v3" stroke-linecap="round" />
+                        </svg>
+                        <span id="status-2" data-i18n="readyToPlay">جاهز للاستماع</span>
+                    </div>
+
+                    <h3 data-i18n="voice2Title">صوتنا من هنا (English Testimony)</h3>
+                    <p data-i18n="voice2Desc">شهادة عن واقع النزوح وفقدان الحقوق والخدمات الأساسية.</p>
+
+                    <label class="upload-circle-btn" for="voiceUpload2">
+                        <span data-i18n="uploadAudioBtn">تبديل الملف الصوتي</span>
+                    </label>
+                    <input type="file" id="voiceUpload2" accept="audio/*" style="display: none;" />
+                    <div class="voice-file-name" id="fileName2">What I saw in Iraq w.mp3</div>
+
+                    <audio id="audioPlayer2" controls preload="metadata" src="What I saw in Iraq w.mp3"></audio>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog" class="section-box">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M12 4a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V7a3 3 0 0 0-3-3z" />
+                        <path d="M6 11a6 6 0 0 0 12 0M12 17v3" stroke-linecap="round" />
+                    </svg>
+                    <h2 data-i18n="blogHeading">المدونة: شاركي تجربتك أو صوتك</h2>
+                </div>
+                <span class="tag-peace" data-i18n="blogTag">تحكم بالظهور</span>
+            </div>
+
+            <form id="blogForm" class="blog-form">
+                <div class="form-row">
+                    <div>
+                        <label for="authorName" data-i18n="labelName">الاسم</label>
+                        <input type="text" id="authorName" dir="auto" data-i18n-placeholder="phName"
+                            placeholder="اسمك أو اسم مستعار" />
+                    </div>
+                    <div>
+                        <label for="authorAge" data-i18n="labelAge">العمر</label>
+                        <input type="number" id="authorAge" min="1" max="120" data-i18n-placeholder="phAge"
+                            placeholder="العمر" />
+                    </div>
+                    <div>
+                        <label for="visibilityOption" data-i18n="labelVisibility">هل يظهر للناس؟</label>
+                        <select id="visibilityOption">
+                            <option value="public" data-i18n="visPublic">نعم، يظهر للناس</option>
+                            <option value="hidden" data-i18n="visHidden">لا، مخفي عن العرض العام</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="storyText" data-i18n="labelStory">التجربة أو الكلمات</label>
+                    <textarea id="storyText" dir="auto" data-i18n-placeholder="phStory"
+                        placeholder="اكتبي تجربتك هنا..."></textarea>
+                </div>
+
+                <div>
+                    <label for="voiceFile" data-i18n="labelVoiceFile">فويس / ملف صوتي (اختياري)</label>
+                    <input type="file" id="voiceFile" accept="audio/*" />
+                </div>
+
+                <button type="submit" class="btn-primary" data-i18n="publishBtn">نشر المشاركة</button>
+            </form>
+
+            <div id="entriesContainer"></div>
+        </section>
+
+        <!-- سلايدات سريعة عن حقوق المرأة والعدالة -->
+        <section id="justice-slides" class="section-box">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="3" y="4" width="18" height="14" rx="2" />
+                        <path d="M8 21h8M12 18v3" stroke-linecap="round" />
+                    </svg>
+                    <h2 data-i18n="slidesHeading">سلايدات سريعة: حقوق المرأة والعدالة</h2>
+                </div>
+                <span class="tag-war" data-i18n="slidesTag">واقع وحقوق</span>
+            </div>
+
+            <div class="quick-slides-box">
+                <div id="slidesContainer"></div>
+
+                <div class="slides-footer">
+                    <div style="display: flex; gap: 10px; align-items: center;">
+                        <button type="button" class="book-btn" id="prevSlideBtn" data-i18n="prevPage">السابق</button>
+                        <span class="book-counter" id="slideCounter">1 / 4</span>
+                        <button type="button" class="book-btn" id="nextSlideBtn" data-i18n="nextPage">التالي</button>
+                    </div>
+                    <div class="book-dots" id="slideDots"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- خارطة طريق متعرجة متحركة من بداية البلد إلى اليوم -->
+        <section id="iraq-roadmap" class="section-box">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <circle cx="6" cy="6" r="2.5" />
+                        <circle cx="18" cy="12" r="2.5" />
+                        <circle cx="8" cy="18" r="2.5" />
+                        <path d="M8.5 6.5l7 5M15.5 12.5l-5 5" stroke-dasharray="2 2" />
+                    </svg>
+                    <h2 data-i18n="roadmapHeading">خارطة المسار: من البداية إلى اليوم</h2>
+                </div>
+                <span class="tag-peace" data-i18n="roadmapTag">طريق متفاعل</span>
+            </div>
+
+            <div class="roadmap-toolbar">
+                <button type="button" class="walk-btn" id="walkRoadBtn" data-i18n="walkRoadBtn">امشِ في الطريق</button>
+                <button type="button" class="book-btn" id="resetRoadBtn" data-i18n="resetRoadBtn">إعادة للبداية</button>
+            </div>
+
+            <div class="roadmap-layout">
+                <div class="winding-road-box">
+                    <div class="road-canvas" id="roadCanvas">
+                        <svg class="road-svg" id="roadSvg" viewBox="0 0 400 460" preserveAspectRatio="none">
+                            <path id="roadBasePath" class="road-base-path"
+                                d="M 110 42 C 295 75, 295 115, 285 135 C 275 160, 105 180, 110 225 C 115 270, 295 280, 285 320 C 275 360, 115 375, 130 418" />
+                            <path id="roadActivePath" class="road-active-path"
+                                d="M 110 42 C 295 75, 295 115, 285 135 C 275 160, 105 180, 110 225 C 115 270, 295 280, 285 320 C 275 360, 115 375, 130 418" />
+                        </svg>
+                        <div class="road-walker" id="roadWalker" aria-hidden="true"></div>
+                        <div id="roadStopsLayer"></div>
+                    </div>
+                </div>
+
+                <div class="roadmap-detail-card" id="roadmapDetail">
+                    <span class="roadmap-step-tag" id="roadmapStepTag">1</span>
+                    <h3 id="roadmapDetailTitle"></h3>
+                    <p id="roadmapDetailText"></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer data-i18n="footerText">
+        ذاكرة العراق والسلام — توثيق وحوار باحترام وخصوصية.
+    </footer>
+
+    <script>
+        const translations = {
+            ar: {
+                dir: "rtl",
+                pageTitle: "عراق الذاكرة وصمود النساء",
+                heroBadge: "ذاكرة العراق والسلام",
+                heroTitle: "عراق الذاكرة وصمود النساء",
+                heroSubtitle: "تاريخ التهجير والحروب، حكايات النساء، إنجازات وأبحاث، وصوت الناس في مساحة تحفظ الخصوصية.",
+                navPeople: "العراقيون كشعب",
+                navWomen: "النساء العراقيات",
+                navAchievements: "الإنجازات",
+                navResearch: "الأبحاث والمصادر",
+                navFigures: "شخصيات بارزة",
+                navGallery: "الصور",
+                navHelpWomen: "كيف نساعد المرأة",
+                navBlog: "المدونة",
+                navSlides: "حقوق المرأة والعدالة",
+                navRoadmap: "خارطة المسار",
+                peopleHeading: "ما يميّز العراقيين كشعب",
+                peopleTag: "ذاكرة وتكافل",
+                peopleCard1Title: "التكافل وقت الأزمات",
+                peopleCard1Text: "تبرز في المجتمع العراقي مبادرات تطوعية حقيقية وقت الشدائد، مثل فرق التطوع في نينوى ومبادرة «مسرة» لدعم الأسر في الأنبار.",
+                peopleCard2Title: "التشبث بالذاكرة والهوية",
+                peopleCard2Text: "ذاكرة ثقافية وفنية وتاريخية حاضرة في حياة الناس ومعالم المدن والعودة إلى البناء رغم التهجير والحروب.",
+                landmarkTitle: "معلم حقيقي في الذاكرة: نصب الشهيد (بغداد)",
+                landmarkText: "من أبرز المعالم المعمارية والرمزية في بغداد، يجمع بين طابع الذاكرة الوطنية والامتداد البصري في قلب المدينة.",
+                womenHeading: "النساء العراقيات",
+                womenTag: "صمود وحضور",
+                womenCard1Title: "مواجهة أعباء النزوح والحروب",
+                womenCard1Text: "تحمّلت العراقيات أعباء مضاعفة في النزوح والفقد وإعالة الأسر، مع حاجة مستمرة للحماية والعدالة والدعم.",
+                womenCard2Title: "حضور علمي ومدني ومجتمعي",
+                womenCard2Text: "تواصل النساء العراقيات إسهامهن في التعليم، الأدب، العمارة، العمل العام، والمبادرات النسائية التوثيقية.",
+                achievementsHeading: "الإنجازات",
+                achievementsTag: "أثر واقعي",
+                ach1Title: "الأدب والعمارة والفن",
+                ach1Text: "إسهامات بارزة مثل نازك الملائكة في الشعر العربي الحديث وزها حديد في العمارة المعاصرة.",
+                ach2Title: "حقوق الإنسان والعمل العام",
+                ach2Text: "حضور لافت مثل د. نزيهة الدليمي في العمل العام وحقوق المرأة، ونادية مراد في الدفاع عن حقوق الإنسان.",
+                ach3Title: "مبادرات التطوع والمجتمع",
+                ach3Text: "فرق تطوعية ومبادرات شبابية ونسائية مثل مبادرة «مسرة» وتوثيق قصص النساء والذاكرة المجتمعية.",
+                researchHeading: "الأبحاث والدراسات والمصادر",
+                researchTag: "توثيق ومصادر",
+                resGroup1Title: "النزوح واللجوء",
+                res1ItemTitle: "IOM العراق (مصفوفة تتبع النزوح DTM):",
+                res1ItemDesc: "بيانات النزوح الداخلي والعودة —",
+                res2ItemTitle: "UNHCR (الوضع في العراق):",
+                res2ItemDesc: "أوضاع اللاجئين والنازحين والحماية —",
+                resGroup2Title: "النساء والتاريخ",
+                res3ItemTitle: "UN Women (الدول العربية والعراق):",
+                res3ItemDesc: "تقارير النساء في النزاعات والحماية والعدالة —",
+                res4ItemTitle: "مراجع ودراسات حقوقية وتاريخية:",
+                res4ItemDesc: "تقارير وأبحاث حول النزاعات والنساء —",
+                openLink: "فتح المصدر",
+                aw1Title: "عنف غير ظاهر",
+                aw1Text: "يشمل السيطرة القسرية، الديون القسرية، العنف التوليدي، والعنف الرقمي.",
+                aw2Title: "بداية مبكرة وصمت",
+                aw2Text: "قد يبدأ العنف مبكراً، وتدفع الوصمة والخوف كثيراً من الناجيات إلى الصمت.",
+                aw3Title: "السلطة والاعتراف",
+                aw3Text: "يرتبط بالسلطة والسيطرة، وتسميته بالاسم تدعم الحماية والعدالة.",
+                sourcePrefix: "المصدر:",
+                readSource: "الاطلاع على المصدر",
+                figuresHeading: "شخصيات بارزة من العراق",
+                figuresTag: "رموز وإنجازات",
+                fig1Name: "نازك الملائكة",
+                fig1Bio: "من أبرز رواد الشعر الحر والتفعيلة في الأدب العربي الحديث، وأسهمت بنقدها وشعرها في تجديد القصيدة العربية.",
+                fig2Name: "زها حديد",
+                fig2Bio: "معمارية عراقية عالمية عُرفت بأسلوبها التفكيكي والانسيابي المبتكر، وحازت جوائز معمارية دولية بارزة منها جائزة بريتزكر.",
+                fig3Name: "د. نزيهة الدليمي",
+                fig3Bio: "من أوائل النساء اللواتي تولين حقيبة وزارية في العراق والمنطقة العربية، وبرزت في الدفاع عن حقوق المرأة والعمل الاجتماعي.",
+                fig4Name: "نادية مراد",
+                fig4Bio: "ناشطة حقوقية عراقية وحائزة على جائزة نوبل للسلام، كرّست جهودها للدفاع عن الناجيات من النزاعات والاتجار بالبشر ودعم المجتمعات المتضررة.",
+                galleryHeading: "صور من الحروب والتهجير",
+                galleryTag: "ذاكرة بصرية",
+                prevPage: "السابق",
+                nextPage: "التالي",
+                helpHeading: "كيف نساعد المرأة (صوتنا جميعاً)",
+                helpTag: "دعم ومبادرة",
+                helpBoxTitle: "كيف نساعد؟",
+                helpPoint1: "إنصات آمن دون لوم واحترام لقرار المرأة وخصوصيتها.",
+                helpPoint2: "وعي واضح بأشكال العنف وقنوات الدعم النفسي والقانوني.",
+                helpPoint3: "دعم التعليم والاستقلال الاقتصادي.",
+                readyToPlay: "جاهز للاستماع",
+                uploadedStatus: "تم الرفع",
+                playingStatus: "قيد التشغيل",
+                pausedStatus: "متوقف مؤقتاً",
+                voice1Title: "من قلب الحكاية (لهجة عراقية)",
+                voice1Desc: "كلمة من واقع التجربة والذاكرة وصمود المرأة.",
+                voice2Title: "صوتنا من هنا (English Testimony)",
+                voice2Desc: "شهادة عن واقع النزوح وفقدان الحقوق والخدمات الأساسية.",
+                uploadAudioBtn: "تبديل الملف الصوتي",
+                blogHeading: "المدونة: شاركي تجربتك أو صوتك",
+                blogTag: "تحكم بالظهور",
+                labelName: "الاسم",
+                phName: "اسمك أو اسم مستعار",
+                labelAge: "العمر",
+                phAge: "العمر",
+                labelVisibility: "هل يظهر للناس؟",
+                visPublic: "نعم، يظهر للناس",
+                visHidden: "لا، مخفي عن العرض العام",
+                labelStory: "التجربة أو الكلمات",
+                phStory: "اكتبي تجربتك هنا...",
+                labelVoiceFile: "فويس / ملف صوتي (اختياري)",
+                publishBtn: "نشر المشاركة",
+                emptyBlogMsg: "لا توجد تجارب معروضة حالياً. يمكنك إضافة تجربة جديدة من النموذج أعلاه.",
+                makePrivateBtn: "جعله خاص",
+                makePublicBtn: "جعله عام",
+                keepBtn: "إبقاء التجربة",
+                keptBtn: "محفوظة (إبقاء)",
+                keptBadgeText: "محفوظة",
+                deleteEntryBtn: "حذف التجربة",
+                agePrefix: "العمر:",
+                anonymousAuthor: "بدون اسم",
+                unspecifiedAge: "غير مذكور",
+                slidesHeading: "سلايدات سريعة: حقوق المرأة والعدالة",
+                slidesTag: "واقع وحقوق",
+                slidesData: [
+                    {
+                        type: "reality",
+                        pill: "الواقع المعاش",
+                        title: "كيف يحدث ضياع الحقوق في الواقع؟",
+                        text: "تواجه النساء في أوقات الأزمات والنزوح والضغوط الاقتصادية ضياعاً لحقوقهن الأساسية؛ أحياناً عبر حرمان من التعليم أو الملكية أو الإرث، وأحياناً بسبب الخوف والوصمة أو غياب المساندة عند التعرض لأي أذى."
+                    },
+                    {
+                        type: "reality",
+                        pill: "صمت وصعوبات",
+                        title: "لماذا يتأخر صوت كثير من النساء؟",
+                        text: "كثيراً ما تُدفع المرأة لتحمّل المسؤولية كاملة بصمت بدافع الحفاظ على الأسرة أو تجنب اللوم الاجتماعي، مما يجعل الوصول إلى الحماية أو المطالبة بالحق أكثر صعوبة."
+                    },
+                    {
+                        type: "justice",
+                        pill: "نحو العدالة",
+                        title: "كيف نمشي بالعدالة خطوة عملية؟",
+                        text: "تمشي العدالة حين تتوفر قوانين واضحة ومنصفة، وقضاء ومسارات قانونية قريبة وآمنة، ووعي مجتمعي يعترف بحق المرأة في الأمان والكرامة دون مساومة."
+                    },
+                    {
+                        type: "justice",
+                        pill: "تمكين واستمرار",
+                        title: "العدالة لا تكتمل دون حماية واستقلال",
+                        text: "الوصول للعدالة يحتاج إلى دعم نفسي وقانوني حقيقي، وفرص عمل وتعليم تمنح المرأة استقلالية وقدرة على حماية نفسها وأسرتها على المدى الطويل."
+                    }
+                ],
+                roadmapHeading: "خارطة المسار: من البداية إلى اليوم",
+                roadmapTag: "طريق متفاعل",
+                walkRoadBtn: "امشِ في الطريق",
+                stopWalkBtn: "إيقاف المشي",
+                resetRoadBtn: "إعادة للبداية",
+                stepLabel: "محطة",
+                roadmapData: [
+                    {
+                        title: "البداية والجذور",
+                        xPct: 27,
+                        yPct: 9,
+                        text: "انطلق المسار من أرض غنية بالذاكرة، والشعر، والعمارة، والعمل المدني، حيث برزت أصوات مبكرة أسست لحضور ثقافي ومجتمعي واسع."
+                    },
+                    {
+                        title: "الحروب والتحولات",
+                        xPct: 71,
+                        yPct: 29,
+                        text: "مرت البلاد بتحولات وحروب قاسية تركت أثراً عميقاً على المدن والذاكرة الجماعية والحياة اليومية للأسر."
+                    },
+                    {
+                        title: "النزوح وإعادة البناء",
+                        xPct: 28,
+                        yPct: 49,
+                        text: "شهد الناس موجات نزوح وفقدان للاستقرار، لكنهم واجهوا ذلك بالتكافل المجتمعي والعودة التدريجية لإعادة إعمار ما تضرر."
+                    },
+                    {
+                        title: "صمود النساء",
+                        xPct: 71,
+                        yPct: 69,
+                        text: "تحمّلت النساء أعباء مضاعفة في رعاية الأسرة والمجتمع، وقدن مبادرات توثيق وحقوق وإنسانية لحماية الذاكرة والناس."
+                    },
+                    {
+                        title: "اليوم والعدالة",
+                        xPct: 33,
+                        yPct: 91,
+                        text: "اليوم نقف أمام واقع يجمع بين الصمود واستمرار المطالبة بالعدالة، وحماية الحقوق، وبناء مستقبل أكثر أماناً وكرامة للجميع."
+                    }
+                ],
+                footerText: "ذاكرة العراق والسلام — توثيق وحوار باحترام وخصوصية."
+            },
+            en: {
+                dir: "ltr",
+                pageTitle: "Iraq: Memory & Women’s Resilience",
+                heroBadge: "Iraq Memory & Peace",
+                heroTitle: "Iraq: Memory & Women’s Resilience",
+                heroSubtitle: "Displacement and conflict history, women’s stories, achievements, research, and community voices in a privacy-respecting space.",
+                navPeople: "Iraqis as a People",
+                navWomen: "Iraqi Women",
+                navAchievements: "Achievements",
+                navResearch: "Research & Sources",
+                navFigures: "Notable Figures",
+                navGallery: "Gallery",
+                navHelpWomen: "Supporting Women",
+                navBlog: "Blog",
+                navSlides: "Women’s Rights & Justice",
+                navRoadmap: "Journey Roadmap",
+                peopleHeading: "What Distinguishes Iraqis as a People",
+                peopleTag: "Memory & Solidarity",
+                peopleCard1Title: "Solidarity in Hardship",
+                peopleCard1Text: "Volunteer initiatives stand out during crises, such as volunteer groups in Nineveh and the Masarra initiative supporting families in Anbar.",
+                peopleCard2Title: "Attachment to Memory & Identity",
+                peopleCard2Text: "Cultural, artistic, and historical memory remains alive across cities, return, and rebuilding despite displacement and war.",
+                landmarkTitle: "Living Landmark: Al-Shaheed Monument (Baghdad)",
+                landmarkText: "An iconic architectural landmark in Baghdad blending national memory with visual presence in the heart of the city.",
+                womenHeading: "Iraqi Women",
+                womenTag: "Resilience & Presence",
+                womenCard1Title: "Facing Displacement & Conflict",
+                womenCard1Text: "Iraqi women bore compounding burdens of displacement, loss, and family care, with ongoing needs for protection, justice, and support.",
+                womenCard2Title: "Academic, Civic & Social Presence",
+                womenCard2Text: "Iraqi women continue contributing across education, literature, architecture, public life, and community documentation.",
+                achievementsHeading: "Achievements",
+                achievementsTag: "Real Impact",
+                ach1Title: "Literature, Architecture & Art",
+                ach1Text: "Notable contributions including Nazik Al-Malaika in modern Arabic poetry and Zaha Hadid in contemporary architecture.",
+                ach2Title: "Human Rights & Public Life",
+                ach2Text: "Prominent voices such as Dr. Naziha Al-Dulaimi in public service and women’s rights, and Nadia Murad in human rights advocacy.",
+                ach3Title: "Volunteer & Community Initiatives",
+                ach3Text: "Youth and women-led initiatives such as Masarra and community memory documentation.",
+                researchHeading: "Research, Studies & Sources",
+                researchTag: "Documentation & Sources",
+                resGroup1Title: "Displacement & Asylum",
+                res1ItemTitle: "IOM Iraq (Displacement Tracking Matrix - DTM):",
+                res1ItemDesc: "Internal displacement and return data —",
+                res2ItemTitle: "UNHCR (Iraq Situation):",
+                res2ItemDesc: "Refugee, displacement, and protection updates —",
+                resGroup2Title: "Women & History",
+                res3ItemTitle: "UN Women (Arab States & Iraq):",
+                res3ItemDesc: "Reports on women in conflict, protection, and justice —",
+                res4ItemTitle: "Human Rights & Historical Studies:",
+                res4ItemDesc: "Reports and research on conflict and women —",
+                openLink: "Open Source",
+                aw1Title: "Hidden Forms of Violence",
+                aw1Text: "Includes coercive control, coerced debt, reproductive violence, and digital abuse.",
+                aw2Title: "Early Onset & Silence",
+                aw2Text: "Violence can start early, while stigma and fear often push survivors into silence.",
+                aw3Title: "Power & Recognition",
+                aw3Text: "Linked to power and control; naming forms of abuse supports protection and accountability.",
+                sourcePrefix: "Source:",
+                readSource: "View Source",
+                figuresHeading: "Notable Figures from Iraq",
+                figuresTag: "Icons & Milestones",
+                fig1Name: "Nazik Al-Malaika",
+                fig1Bio: "Pioneering figure in modern Arabic free verse who reshaped contemporary Arabic poetry and literary criticism.",
+                fig2Name: "Zaha Hadid",
+                fig2Bio: "Globally renowned Iraqi architect celebrated for innovative fluid forms and major international honors including the Pritzker Prize.",
+                fig3Name: "Dr. Naziha Al-Dulaimi",
+                fig3Bio: "Among the earliest women to hold a ministerial role in Iraq and the region, advocating for women’s rights and social welfare.",
+                fig4Name: "Nadia Murad",
+                fig4Bio: "Iraqi human rights advocate and Nobel Peace Prize laureate dedicated to defending conflict survivors and affected communities.",
+                galleryHeading: "Images of War & Displacement",
+                galleryTag: "Visual Memory",
+                prevPage: "Previous",
+                nextPage: "Next",
+                helpHeading: "How We Help Women (Our Collective Voice)",
+                helpTag: "Support & Action",
+                helpBoxTitle: "How Can We Help?",
+                helpPoint1: "Safe, non-judgmental listening that respects a woman’s agency and privacy.",
+                helpPoint2: "Clear awareness of forms of violence and psychological/legal support channels.",
+                helpPoint3: "Support for education and economic independence.",
+                readyToPlay: "Ready to Listen",
+                uploadedStatus: "Uploaded",
+                playingStatus: "Playing",
+                pausedStatus: "Paused",
+                voice1Title: "From the Heart of the Story (Iraqi Arabic)",
+                voice1Desc: "Words rooted in lived experience, memory, and women’s resilience.",
+                voice2Title: "Our Voice from Here (English Testimony)",
+                voice2Desc: "A witness account of displacement, lost rights, and basic service gaps.",
+                uploadAudioBtn: "Replace Audio File",
+                blogHeading: "Blog: Share Your Story or Voice",
+                blogTag: "Visibility Control",
+                labelName: "Name",
+                phName: "Your name or nickname",
+                labelAge: "Age",
+                phAge: "Age",
+                labelVisibility: "Visible to the public?",
+                visPublic: "Yes, visible to everyone",
+                visHidden: "No, hidden from public view",
+                labelStory: "Story or Words",
+                phStory: "Write your story here...",
+                labelVoiceFile: "Voice / Audio File (Optional)",
+                publishBtn: "Publish Entry",
+                emptyBlogMsg: "No entries yet. Use the form above to add a story or voice note.",
+                makePrivateBtn: "Set Private",
+                makePublicBtn: "Set Public",
+                keepBtn: "Keep Entry",
+                keptBtn: "Kept",
+                keptBadgeText: "Kept",
+                deleteEntryBtn: "Delete",
+                agePrefix: "Age:",
+                anonymousAuthor: "Anonymous",
+                unspecifiedAge: "Unspecified",
+                slidesHeading: "Quick Slides: Women’s Rights & Justice",
+                slidesTag: "Reality & Rights",
+                slidesData: [
+                    {
+                        type: "reality",
+                        pill: "Lived Reality",
+                        title: "How Do Rights Get Lost in Practice?",
+                        text: "During crises, displacement, and economic pressure, women often face loss of fundamental rights—through barriers to education, inheritance, or property, or due to fear, stigma, and lack of support after harm."
+                    },
+                    {
+                        type: "reality",
+                        pill: "Silence & Barriers",
+                        title: "Why Are Many Women’s Voices Delayed?",
+                        text: "Many women carry heavy burdens quietly to protect their families or avoid social blame, making it harder to access protection or claim their rights."
+                    },
+                    {
+                        type: "justice",
+                        pill: "Path to Justice",
+                        title: "How Do We Move Forward with Justice?",
+                        text: "Justice advances through fair, clear laws, accessible and safe legal pathways, and community awareness that upholds safety and dignity without compromise."
+                    },
+                    {
+                        type: "justice",
+                        pill: "Protection & Independence",
+                        title: "Justice Requires Protection & Autonomy",
+                        text: "Real justice relies on genuine legal and psychosocial support alongside education and economic independence so women can thrive safely."
+                    }
+                ],
+                roadmapHeading: "Journey Roadmap: From the Beginning to Today",
+                roadmapTag: "Interactive Path",
+                walkRoadBtn: "Walk the Path",
+                stopWalkBtn: "Stop Walking",
+                resetRoadBtn: "Reset to Start",
+                stepLabel: "Milestone",
+                roadmapData: [
+                    {
+                        title: "Roots & Beginning",
+                        xPct: 27,
+                        yPct: 9,
+                        text: "The journey begins in a land rich with memory, poetry, architecture, and civic life, shaped by early voices that built deep cultural presence."
+                    },
+                    {
+                        title: "Wars & Upheaval",
+                        xPct: 71,
+                        yPct: 29,
+                        text: "Periods of conflict and upheaval deeply affected cities, collective memory, and everyday family life."
+                    },
+                    {
+                        title: "Displacement & Rebuild",
+                        xPct: 28,
+                        yPct: 49,
+                        text: "Communities experienced displacement and loss of stability, met by grassroots solidarity and gradual efforts to rebuild."
+                    },
+                    {
+                        title: "Women’s Resilience",
+                        xPct: 71,
+                        yPct: 69,
+                        text: "Women carried compounding responsibilities for families and communities while leading documentation, human rights, and care initiatives."
+                    },
+                    {
+                        title: "Today & Justice",
+                        xPct: 33,
+                        yPct: 91,
+                        text: "Today’s reality reflects both resilience and ongoing work toward justice, protecting rights, and building a safer, dignified future."
+                    }
+                ],
+                footerText: "Iraq Memory & Peace — Documentation and dialogue with respect and privacy."
+            }
+        };
+
+        const langBtns = document.querySelectorAll("[data-lang-btn]");
+
+        function getPack() {
+            const lang = localStorage.getItem("iraq_memory_lang_v2") || "ar";
+            return translations[lang] || translations.ar;
+        }
+
+        function applyLanguage(lang) {
+            const pack = translations[lang] || translations.ar;
+            document.documentElement.lang = lang;
+            document.documentElement.dir = pack.dir;
+            document.title = pack.pageTitle;
+
+            langBtns.forEach((btn) => {
+                btn.classList.toggle("active", btn.getAttribute("data-lang-btn") === lang);
+            });
+
+            document.querySelectorAll("[data-i18n]").forEach((el) => {
+                const key = el.getAttribute("data-i18n");
+                if (pack[key] !== undefined) {
+                    el.textContent = pack[key];
+                }
+            });
+
+            document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+                const key = el.getAttribute("data-i18n-placeholder");
+                if (pack[key] !== undefined) {
+                    el.placeholder = pack[key];
+                }
+            });
+
+            ["status-1", "status-2"].forEach((id) => {
+                const statusEl = document.getElementById(id);
+                if (statusEl && !statusEl.dataset.customState) {
+                    statusEl.textContent = pack.readyToPlay;
+                }
+            });
+
+            localStorage.setItem("iraq_memory_lang_v2", lang);
+            renderEntries(currentEntries);
+            renderSlides();
+            renderRoadmap();
+        }
+
+        langBtns.forEach((btn) => {
+            btn.addEventListener("click", () => {
+                applyLanguage(btn.getAttribute("data-lang-btn"));
+            });
+        });
+
+        /* منطق الكتاب القابل للتقليب */
+        const pages = Array.from(document.querySelectorAll(".book-page"));
+        const prevPageBtn = document.getElementById("prevPageBtn");
+        const nextPageBtn = document.getElementById("nextPageBtn");
+        const bookCounter = document.getElementById("bookCounter");
+        const bookDots = document.getElementById("bookDots");
+        const bookWrapper = document.getElementById("bookWrapper");
+        let currentPage = 0;
+
+        pages.forEach((_, idx) => {
+            const dot = document.createElement("button");
+            dot.type = "button";
+            dot.className = "book-dot";
+            dot.setAttribute("aria-label", `Page ${idx + 1}`);
+            dot.addEventListener("click", (e) => {
+                e.stopPropagation();
+                goToPage(idx);
+            });
+            bookDots.appendChild(dot);
+        });
+
+        const dotBtns = Array.from(bookDots.querySelectorAll(".book-dot"));
+
+        function updateBookUI() {
+            pages.forEach((page, idx) => {
+                page.classList.remove("flipped-next", "flipped-prev");
+                page.style.zIndex = String(pages.length - Math.abs(idx - currentPage));
+
+                if (idx < currentPage) {
+                    page.classList.add("flipped-next");
+                    page.style.zIndex = String(idx + 1);
+                } else if (idx > currentPage) {
+                    page.classList.add("flipped-prev");
+                    page.style.zIndex = String(pages.length - idx);
+                } else {
+                    page.style.zIndex = String(pages.length + 5);
+                }
+            });
+
+            bookCounter.textContent = `${currentPage + 1} / ${pages.length}`;
+            prevPageBtn.disabled = currentPage === 0;
+            nextPageBtn.disabled = currentPage === pages.length - 1;
+
+            dotBtns.forEach((dot, idx) => {
+                dot.classList.toggle("active", idx === currentPage);
+            });
+        }
+
+        function goToPage(targetIdx) {
+            if (targetIdx < 0 || targetIdx >= pages.length) return;
+            currentPage = targetIdx;
+            updateBookUI();
+        }
+
+        nextPageBtn.addEventListener("click", () => {
+            if (currentPage < pages.length - 1) goToPage(currentPage + 1);
+        });
+
+        prevPageBtn.addEventListener("click", () => {
+            if (currentPage > 0) goToPage(currentPage - 1);
+        });
+
+        bookWrapper.addEventListener("click", () => {
+            if (currentPage < pages.length - 1) {
+                goToPage(currentPage + 1);
+            } else {
+                goToPage(0);
+            }
+        });
+
+        updateBookUI();
+
+        function setupVoiceCircle(inputId, audioId, orbId, statusId, fileNameId) {
+            const input = document.getElementById(inputId);
+            const audio = document.getElementById(audioId);
+            const orb = document.getElementById(orbId);
+            const status = document.getElementById(statusId);
+            const fileName = document.getElementById(fileNameId);
+
+            input.addEventListener("change", () => {
+                if (input.files && input.files[0]) {
+                    const file = input.files[0];
+                    const url = URL.createObjectURL(file);
+                    audio.src = url;
+                    fileName.textContent = file.name;
+                    status.dataset.customState = "uploaded";
+                    status.textContent = getPack().uploadedStatus;
+                }
+            });
+
+            audio.addEventListener("play", () => {
+                orb.classList.add("is-playing");
+                status.dataset.customState = "playing";
+                status.textContent = getPack().playingStatus;
+            });
+
+            audio.addEventListener("pause", () => {
+                orb.classList.remove("is-playing");
+                if (audio.src) {
+                    status.dataset.customState = "paused";
+                    status.textContent = getPack().pausedStatus;
+                }
+            });
+
+            audio.addEventListener("ended", () => {
+                orb.classList.remove("is-playing");
+                delete status.dataset.customState;
+                status.textContent = getPack().readyToPlay;
+            });
+        }
+
+        setupVoiceCircle("voiceUpload1", "audioPlayer1", "orb-1", "status-1", "fileName1");
+        setupVoiceCircle("voiceUpload2", "audioPlayer2", "orb-2", "status-2", "fileName2");
+
+        const blogForm = document.getElementById("blogForm");
+        const entriesContainer = document.getElementById("entriesContainer");
+        const STORAGE_KEY = "iraq_memory_blog_entries_v2";
+
+        const defaultEntries = [];
+
+        function loadEntries() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved !== null) return JSON.parse(saved);
+            } catch (err) {
+                console.error(err);
+            }
+            return [...defaultEntries];
+        }
+
+        function saveEntries(entries) {
+            try {
+                const serializable = entries.map((item) => ({
+                    id: item.id,
+                    name: item.name,
+                    age: item.age,
+                    text: item.text,
+                    visibility: item.visibility,
+                    kept: Boolean(item.kept),
+                    audioUrl: item.audioUrl && item.audioUrl.startsWith("blob:") ? "" : item.audioUrl
+                }));
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(serializable));
+            } catch (err) {
+                console.error(err);
+            }
+        }
+
+        let currentEntries = loadEntries();
+
+        window.toggleVisibility = function (id) {
+            currentEntries = currentEntries.map((item) => {
+                if (item.id === id) {
+                    return {
+                        ...item,
+                        visibility: item.visibility === "public" ? "hidden" : "public"
+                    };
+                }
+                return item;
+            });
+            saveEntries(currentEntries);
+            renderEntries(currentEntries);
+        };
+
+        window.toggleKeep = function (id) {
+            currentEntries = currentEntries.map((item) => {
+                if (item.id === id) {
+                    return { ...item, kept: !item.kept };
+                }
+                return item;
+            });
+            saveEntries(currentEntries);
+            renderEntries(currentEntries);
+        };
+
+        window.deleteEntry = function (id) {
+            currentEntries = currentEntries.filter((item) => item.id !== id);
+            saveEntries(currentEntries);
+            renderEntries(currentEntries);
+        };
+
+        function renderEntries(entries) {
+            const pack = getPack();
+            entriesContainer.innerHTML = "";
+
+            if (!entries || entries.length === 0) {
+                entriesContainer.innerHTML = `<div class="empty-state">${pack.emptyBlogMsg}</div>`;
+                return;
+            }
+
+            entries.forEach((entry) => {
+                const card = document.createElement("article");
+                card.className = `entry-card${entry.kept ? " is-kept" : ""}`;
+
+                const displayName = entry.name?.trim() ? entry.name.trim() : pack.anonymousAuthor;
+                const displayAge = entry.age?.trim()
+                    ? `${pack.agePrefix} ${entry.age.trim()}`
+                    : `${pack.agePrefix} ${pack.unspecifiedAge}`;
+                const isPublic = entry.visibility === "public";
+                const badgeClass = isPublic ? "privacy-public" : "privacy-hidden";
+                const badgeText = isPublic ? pack.visPublic : pack.visHidden;
+                const toggleVisLabel = isPublic ? pack.makePrivateBtn : pack.makePublicBtn;
+                const keepBtnLabel = entry.kept ? pack.keptBtn : pack.keepBtn;
+
+                card.innerHTML = `
+          <div class="entry-meta">
+            <strong dir="auto">${displayName}</strong>
+            <span>•</span>
+            <span>${displayAge}</span>
+            <span class="privacy-badge ${badgeClass}">${badgeText}</span>
+            ${entry.kept ? `<span class="kept-badge">${pack.keptBadgeText}</span>` : ""}
+          </div>
+          <p dir="auto">${entry.text || ""}</p>
+          ${entry.audioUrl ? `<audio controls src="${entry.audioUrl}" style="width:100%; margin-top:10px;"></audio>` : ""}
+          <div class="entry-actions">
+            <button type="button" class="action-btn" onclick="toggleVisibility('${entry.id}')">${toggleVisLabel}</button>
+            <button type="button" class="action-btn ${entry.kept ? "keep-active" : ""}" onclick="toggleKeep('${entry.id}')">${keepBtnLabel}</button>
+            <button type="button" class="action-btn delete-btn" onclick="deleteEntry('${entry.id}')">${pack.deleteEntryBtn}</button>
+          </div>
+        `;
+
+                entriesContainer.appendChild(card);
+            });
+        }
+
+        /* سلايدات سريعة عن حقوق المرأة والعدالة */
+        const slidesContainer = document.getElementById("slidesContainer");
+        const prevSlideBtn = document.getElementById("prevSlideBtn");
+        const nextSlideBtn = document.getElementById("nextSlideBtn");
+        const slideCounter = document.getElementById("slideCounter");
+        const slideDots = document.getElementById("slideDots");
+        let currentSlide = 0;
+
+        function renderSlides() {
+            const pack = getPack();
+            const slides = pack.slidesData || [];
+            if (!slides.length) return;
+
+            if (currentSlide >= slides.length) currentSlide = 0;
+
+            slidesContainer.innerHTML = "";
+            slideDots.innerHTML = "";
+
+            slides.forEach((s, idx) => {
+                const panel = document.createElement("div");
+                panel.className = `slide-panel${idx === currentSlide ? " active" : ""}`;
+                const pillClass = s.type === "justice" ? "slide-pill justice-pill" : "slide-pill";
+                panel.innerHTML = `
+          <span class="${pillClass}">${s.pill}</span>
+          <h3>${s.title}</h3>
+          <p>${s.text}</p>
+        `;
+                slidesContainer.appendChild(panel);
+
+                const dot = document.createElement("button");
+                dot.type = "button";
+                dot.className = `book-dot${idx === currentSlide ? " active" : ""}`;
+                dot.setAttribute("aria-label", `Slide ${idx + 1}`);
+                dot.addEventListener("click", () => {
+                    currentSlide = idx;
+                    renderSlides();
+                });
+                slideDots.appendChild(dot);
+            });
+
+            slideCounter.textContent = `${currentSlide + 1} / ${slides.length}`;
+            prevSlideBtn.disabled = currentSlide === 0;
+            nextSlideBtn.disabled = currentSlide === slides.length - 1;
+        }
+
+        prevSlideBtn.addEventListener("click", () => {
+            if (currentSlide > 0) {
+                currentSlide--;
+                renderSlides();
+            }
+        });
+
+        nextSlideBtn.addEventListener("click", () => {
+            const total = getPack().slidesData.length;
+            if (currentSlide < total - 1) {
+                currentSlide++;
+                renderSlides();
+            }
+        });
+
+        /* خارطة الطريق المتعرجة المتحركة */
+        const roadStopsLayer = document.getElementById("roadStopsLayer");
+        const roadActivePath = document.getElementById("roadActivePath");
+        const roadWalker = document.getElementById("roadWalker");
+        const walkRoadBtn = document.getElementById("walkRoadBtn");
+        const resetRoadBtn = document.getElementById("resetRoadBtn");
+        const roadmapStepTagEl = document.getElementById("roadmapStepTag");
+        const roadmapDetailTitleEl = document.getElementById("roadmapDetailTitle");
+        const roadmapDetailTextEl = document.getElementById("roadmapDetailText");
+
+        let activeMilestone = 0;
+        let walkTimer = null;
+
+        function stopWalking() {
+            if (walkTimer) {
+                clearInterval(walkTimer);
+                walkTimer = null;
+            }
+            walkRoadBtn.classList.remove("is-walking");
+            walkRoadBtn.textContent = getPack().walkRoadBtn;
+        }
+
+        function updateWalkerAndPath(milestones) {
+            const totalLen = roadActivePath.getTotalLength();
+            roadActivePath.style.strokeDasharray = String(totalLen);
+            const progressRatio = milestones.length > 1 ? activeMilestone / (milestones.length - 1) : 0;
+            const offset = totalLen * (1 - progressRatio);
+            roadActivePath.style.strokeDashoffset = String(offset);
+
+            const currentStop = milestones[activeMilestone];
+            roadWalker.style.left = `${currentStop.xPct}%`;
+            roadWalker.style.top = `${currentStop.yPct}%`;
+        }
+
+        function renderRoadmap() {
+            const pack = getPack();
+            const milestones = pack.roadmapData || [];
+            if (!milestones.length) return;
+
+            if (activeMilestone >= milestones.length) activeMilestone = 0;
+
+            roadStopsLayer.innerHTML = "";
+
+            milestones.forEach((m, idx) => {
+                const stopBtn = document.createElement("button");
+                stopBtn.type = "button";
+                stopBtn.className = `road-stop${idx <= activeMilestone ? " reached" : ""}${idx === activeMilestone ? " active" : ""}`;
+                stopBtn.style.left = `${m.xPct}%`;
+                stopBtn.style.top = `${m.yPct}%`;
+                stopBtn.innerHTML = `
+          <span class="road-num">${idx + 1}</span>
+          <span class="road-stop-text">${m.title}</span>
+        `;
+                stopBtn.addEventListener("click", () => {
+                    stopWalking();
+                    activeMilestone = idx;
+                    renderRoadmap();
+                });
+                roadStopsLayer.appendChild(stopBtn);
+            });
+
+            const current = milestones[activeMilestone];
+            roadmapStepTagEl.textContent = `${pack.stepLabel} ${activeMilestone + 1} / ${milestones.length}`;
+            roadmapDetailTitleEl.textContent = current.title;
+            roadmapDetailTextEl.textContent = current.text;
+
+            requestAnimationFrame(() => updateWalkerAndPath(milestones));
+        }
+
+        walkRoadBtn.addEventListener("click", () => {
+            if (walkTimer) {
+                stopWalking();
+                return;
+            }
+
+            const milestones = getPack().roadmapData;
+            if (activeMilestone >= milestones.length - 1) {
+                activeMilestone = 0;
+                renderRoadmap();
+            }
+
+            walkRoadBtn.classList.add("is-walking");
+            walkRoadBtn.textContent = getPack().stopWalkBtn;
+
+            walkTimer = setInterval(() => {
+                const list = getPack().roadmapData;
+                if (activeMilestone < list.length - 1) {
+                    activeMilestone++;
+                    renderRoadmap();
+                } else {
+                    stopWalking();
+                }
+            }, 1250);
+        });
+
+        resetRoadBtn.addEventListener("click", () => {
+            stopWalking();
+            activeMilestone = 0;
+            renderRoadmap();
+        });
+
+        const initialLang = localStorage.getItem("iraq_memory_lang_v2") || "ar";
+        applyLanguage(initialLang);
+
+        blogForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById("authorName").value;
+            const age = document.getElementById("authorAge").value;
+            const visibility = document.getElementById("visibilityOption").value;
+            const text = document.getElementById("storyText").value;
+            const fileInput = document.getElementById("voiceFile");
+
+            let audioUrl = "";
+            if (fileInput.files && fileInput.files[0]) {
+                audioUrl = URL.createObjectURL(fileInput.files[0]);
+            }
+
+            currentEntries.unshift({
+                id: "entry_" + Date.now() + "_" + Math.random().toString(36).slice(2, 7),
+                name,
+                age,
+                text,
+                visibility,
+                kept: false,
+                audioUrl
+            });
+
+            saveEntries(currentEntries);
+            renderEntries(currentEntries);
+            blogForm.reset();
+        });
+    </script>
+</body>
+
+</html>
